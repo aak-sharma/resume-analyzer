@@ -1,9 +1,9 @@
 import streamlit as st
-import PyPDF2
+import pypdf
 
 # Function to extract text from PDF
 def extract_text(file):
-    pdf_reader = PyPDF2.PdfReader(file)
+    pdf_reader = pypdf.PdfReader(file)
     text = ""
 
     for page in pdf_reader.pages:
